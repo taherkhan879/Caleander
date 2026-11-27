@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.calendar-container {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.calendar-header h1 {
+  font-size: 24px;
+  color: #1e293b;
+}
+
+.today-button {
+  padding: 8px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.month-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.month-navigation h2 {
+  font-size: 20px;
+  color: #334155;
+}
+
+.month-navigation button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f5f9;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.month-navigation button:hover {
+  background: #dbeafe;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.weekday {
+  text-align: center;
+  font-weight: bold;
+  color: #64748b;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.calendar-day {
+  height: 45px;
+  border: none;
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #334155;
+  transition: 0.2s;
+}
+
+.calendar-day:hover {
+  background: #e0f2fe;
+}
+
+.other-month {
+  color: #cbd5e1;
+}
+
+.today {
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.selected {
+  background: #2563eb;
+  color: white;
+}
+
+.selected:hover {
+  background: #1d4ed8;
+}
+
+.selected-date {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.selected-date p {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.selected-date h3 {
+  color: #1e293b;
+  font-size: 17px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .calendar-container {
+    padding: 20px;
+  }
+
+  .calendar-day {
+    height: 40px;
+  }
+
+  .month-navigation h2 {
+    font-size: 17px;
+  }
+
+  .calendar-header h1 {
+    font-size: 21px;
+  }
+}
