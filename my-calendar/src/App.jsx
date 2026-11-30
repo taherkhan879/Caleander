@@ -125,7 +125,7 @@ function App() {
 <h1>Taher Caleander</h1>
         {/* Calendar Header */}
         <div className="calendar-header">
-          <h1>My Calendar</h1>
+          <h1>My Calendar TAher</h1>
 
           <button className="today-button" onClick={goToToday}>
             Today
